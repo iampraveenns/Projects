@@ -18,6 +18,11 @@ header {
     box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
 }
 
+header h1 {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
 .logo {
     padding: 15px;
     display: flex;
@@ -48,11 +53,85 @@ nav a:hover {
 }
 
 main {
+    margin: 10px;
+    padding: 10px;
+}
+
+.preference {
+    margin: 10px;
+    padding: 5px;
+}
+
+.preference h2 {
+    margin: 5px;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+.preference-subtitle {
+    margin-bottom: 15px;
+    padding: 5px;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: auto;
+    height: auto;
+    border: 2px solid #4B1426;
+    border-radius: 10px;
+    transition: all 0.5s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    background-color: #B5B9F0;
+}
+
+.card img {
+    width: 400px;
+    height: 250px;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.card h3 {
+    padding-top: 5px;
+    letter-spacing: 1px;
+}
+
+.card button {
+    margin-top: 5px;
+    margin-bottom: 10px;
+    padding: 10px 25px;
+    border-radius: 5px;
+    border: none;
+    background-color: #4B1426;
+    color: white;
+    transition: all 0.5s ease;
 
 }
 
+.card button:hover {
+    cursor: pointer;
+    transform: scale(1.05);
+}
+
+.card p {
+    margin: 5px;
+}
+
 footer {
-    position: fixed;
+    position: static;
     left: 0;
     bottom: 0;
     width: 100%;
@@ -61,6 +140,11 @@ footer {
     justify-content: space-around;
     background-color: #0B1849;
     color: #EBEDE3;
+}
+
+footer div h3 {
+    text-transform: uppercase;
+    letter-spacing: 2px;
 }
 
 .details {
