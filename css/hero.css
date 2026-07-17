@@ -5,7 +5,7 @@
 }
 
 body {
-    background: linear-gradient(to right, #CFEBFF , #FBEFEF);
+    background: linear-gradient(to right, #CFEBFF, #FBEFEF);
 }
 
 header {
@@ -21,6 +21,7 @@ header {
 header h1 {
     text-transform: uppercase;
     letter-spacing: 1px;
+    font-weight: 900;
 }
 
 .logo {
@@ -85,7 +86,7 @@ main {
     display: flex;
     flex-direction: column;
     align-items: center;
-    width: auto;
+    width: 300px;
     height: auto;
     border: 2px solid #4B1426;
     border-radius: 10px;
@@ -98,7 +99,7 @@ main {
 }
 
 .card img {
-    width: 400px;
+    width: 300px;
     height: 250px;
     padding: 10px;
     border-radius: 15px;
@@ -128,6 +129,29 @@ main {
 
 .card p {
     margin: 5px;
+}
+
+.find-place {
+    margin: 20px;
+    padding: 10px;
+}
+
+.find-place h2 {
+    text-align: center;
+    margin: 10px;
+    padding: 10px;
+    text-transform: capitalize;
+}
+
+.find-place .card {
+    margin-top: 5px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.find-place .card h3 {
+    padding: 5px;
+
 }
 
 footer {
