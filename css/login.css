@@ -1,0 +1,66 @@
+main {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+form h1{
+    text-align: center;
+    margin: 10px;
+    padding: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+form {
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 2.5rem;
+    margin-bottom: 2rem;
+    padding: 10px 15px;
+    width: 500px;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+form input {
+    padding: 5px 10px;
+    margin: 10px;
+}
+
+form .name {
+    margin-bottom: 15px;
+}
+
+form .password {
+    margin: 10px 2px;
+}
+
+form a {
+    margin: 5px;
+}
+
+form button {
+    margin: 15px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    background-color: #0B1849;
+    color: #EBEDE3;
+    transition: all 0.5s ease;
+}
+
+form button:hover {
+    cursor: pointer;
+    transform: scale(1.05);
+    background-color: #0A2947;
+}
+
+form .links a{
+    margin: 2px;
+    padding: 2px;
+    transition: all 0.2s ease;
+}
+
+form .links a:hover {
+    color: #95271D;
+}
